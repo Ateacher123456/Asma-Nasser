@@ -1,0 +1,8 @@
+{
+  "name": "Remix My Favourite Animal Lab",
+  "description": "An interactive Grade 6 EFL writing lab where students discover, analyze, organize, plan, write, and revise a descriptive paragraph about their favourite animal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
